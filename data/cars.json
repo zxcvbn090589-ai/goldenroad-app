@@ -1,5 +1,5 @@
 {
- "updated": "30.11.2026 13:29",
+ "updated": "01.12.2026 01:34",
  "cars": [
   {
    "id": "438024044",
@@ -18,8 +18,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/gac/trumpchi_gs4/438024044.html",
    "img": "img/438024044.jpg",
-   "cls": 1,
-   "photos": 12
+   "photos": 12,
+   "cls": 1
   },
   {
    "id": "214416988",
@@ -2172,7 +2172,7 @@
    "box": "робот",
    "drive": "передний",
    "km": "58 000 км",
-   "price": 2210000,
+   "price": 2300000,
    "abroad": true,
    "noMileageRu": true,
    "location": "Китай → Владивосток",
