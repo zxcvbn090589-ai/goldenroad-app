@@ -1,6 +1,26 @@
 {
- "updated": "30.11.2026 07:48",
+ "updated": "30.11.2026 13:29",
  "cars": [
+  {
+   "id": "438024044",
+   "make": "GAC",
+   "model": "Trumpchi GS4",
+   "year": 2022,
+   "trim": "",
+   "engine": "1.5 л (159 л.с.)",
+   "fuel": "бензин",
+   "box": "автомат",
+   "drive": "",
+   "km": "41 000 км",
+   "price": 1430000,
+   "abroad": true,
+   "noMileageRu": true,
+   "location": "Китай → Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/gac/trumpchi_gs4/438024044.html",
+   "img": "img/438024044.jpg",
+   "cls": 1,
+   "photos": 12
+  },
   {
    "id": "214416988",
    "make": "Toyota",
