@@ -1,6 +1,66 @@
 {
- "updated": "10.12.2026 20:28",
+ "updated": "11.12.2026 15:56",
  "cars": [
+  {
+   "id": "683083239",
+   "make": "Toyota",
+   "model": "Corolla",
+   "year": 2022,
+   "trim": "1.2 CVT 185T Elite PLUS",
+   "engine": "1.2 л (116 л.с.)",
+   "fuel": "бензин",
+   "box": "вариатор",
+   "drive": "передний",
+   "km": "32 000 км",
+   "price": 1290000,
+   "abroad": true,
+   "noMileageRu": true,
+   "location": "Китай → Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/toyota/corolla/683083239.html",
+   "img": "img/683083239.jpg",
+   "cls": 1,
+   "photos": 12
+  },
+  {
+   "id": "747457672",
+   "make": "Hyundai",
+   "model": "Elantra",
+   "year": 2022,
+   "trim": "1.5 CVT 2WD LUX Premium Edition",
+   "engine": "1.5 л (115 л.с.)",
+   "fuel": "бензин",
+   "box": "вариатор",
+   "drive": "передний",
+   "km": "39 000 км",
+   "price": 1320000,
+   "abroad": true,
+   "noMileageRu": true,
+   "location": "Китай → Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/hyundai/elantra/747457672.html",
+   "img": "img/747457672.jpg",
+   "cls": 1,
+   "photos": 12
+  },
+  {
+   "id": "375629697",
+   "make": "Toyota",
+   "model": "Corolla",
+   "year": 2022,
+   "trim": "1.2 CVT 185T Elite PLUS",
+   "engine": "1.2 л (116 л.с.)",
+   "fuel": "бензин",
+   "box": "вариатор",
+   "drive": "передний",
+   "km": "37 000 км",
+   "price": 1250000,
+   "abroad": true,
+   "noMileageRu": true,
+   "location": "Китай → Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/toyota/corolla/375629697.html",
+   "img": "img/375629697.jpg",
+   "cls": 1,
+   "photos": 12
+  },
   {
    "id": "785463776",
    "make": "Volkswagen",
@@ -18,8 +78,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/volkswagen/tharu/785463776.html",
    "img": "img/785463776.jpg",
-   "cls": 1,
-   "photos": 12
+   "photos": 12,
+   "cls": 1
   },
   {
    "id": "186906140",
@@ -38,8 +98,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/volkswagen/tayron/186906140.html",
    "img": "img/186906140.jpg",
-   "cls": 2,
-   "photos": 12
+   "photos": 12,
+   "cls": 2
   },
   {
    "id": "566650933",
@@ -1012,7 +1072,7 @@
    "box": "вариатор",
    "drive": "передний",
    "km": "33 000 км",
-   "price": 1360000,
+   "price": 1260000,
    "abroad": true,
    "noMileageRu": true,
    "location": "Китай → Владивосток",
