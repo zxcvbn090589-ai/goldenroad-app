@@ -1,6 +1,26 @@
 {
- "updated": "13.12.2026 00:54",
+ "updated": "13.12.2026 16:28",
  "cars": [
+  {
+   "id": "303009312",
+   "make": "GAC",
+   "model": "Trumpchi GS4",
+   "year": 2022,
+   "trim": "",
+   "engine": "1.5 л (159 л.с.)",
+   "fuel": "бензин",
+   "box": "автомат",
+   "drive": "передний",
+   "km": "25 000 км",
+   "price": 1430000,
+   "abroad": true,
+   "noMileageRu": true,
+   "location": "Китай → Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/gac/trumpchi_gs4/303009312.html",
+   "img": "img/303009312.jpg",
+   "cls": 1,
+   "photos": 12
+  },
   {
    "id": "109163351",
    "make": "Toyota",
@@ -18,8 +38,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/toyota/corolla/109163351.html",
    "img": "img/109163351.jpg",
-   "cls": 1,
-   "photos": 12
+   "photos": 12,
+   "cls": 1
   },
   {
    "id": "292433073",
@@ -38,8 +58,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/hyundai/elantra/292433073.html",
    "img": "img/292433073.jpg",
-   "cls": 1,
-   "photos": 12
+   "photos": 12,
+   "cls": 1
   },
   {
    "id": "774952018",
@@ -58,8 +78,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/changan/cs35_plus/774952018.html",
    "img": "img/774952018.jpg",
-   "cls": 1,
-   "photos": 12
+   "photos": 12,
+   "cls": 1
   },
   {
    "id": "544507215",
@@ -78,8 +98,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/nissan/kicks/544507215.html",
    "img": "img/544507215.jpg",
-   "cls": 0,
-   "photos": 12
+   "photos": 12,
+   "cls": 0
   },
   {
    "id": "683083239",
