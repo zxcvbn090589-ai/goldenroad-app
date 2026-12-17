@@ -1,6 +1,26 @@
 {
- "updated": "16.12.2026 15:59",
+ "updated": "17.12.2026 15:58",
  "cars": [
+  {
+   "id": "468961530",
+   "make": "Toyota",
+   "model": "RAV4",
+   "year": 2026,
+   "trim": "2.0 CVT 4WD Luxury",
+   "engine": "2.0 л (171 л.с.)",
+   "fuel": "бензин",
+   "box": "вариатор",
+   "drive": "4WD",
+   "km": "новый",
+   "price": 4400000,
+   "abroad": false,
+   "noMileageRu": false,
+   "location": "Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/toyota/rav4/468961530.html",
+   "img": "img/468961530.jpg",
+   "cls": 2,
+   "photos": 12
+  },
   {
    "id": "397662995",
    "make": "Audi",
@@ -18,8 +38,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/audi/q3/397662995.html",
    "img": "img/397662995.jpg",
-   "cls": 1,
-   "photos": 12
+   "photos": 12,
+   "cls": 1
   },
   {
    "id": "296658962",
@@ -38,8 +58,8 @@
    "location": "Китай → Владивосток",
    "url": "https://auto.drom.ru/vladivostok/volkswagen/tayron/296658962.html",
    "img": "img/296658962.jpg",
-   "cls": 2,
-   "photos": 12
+   "photos": 12,
+   "cls": 2
   },
   {
    "id": "459987895",
