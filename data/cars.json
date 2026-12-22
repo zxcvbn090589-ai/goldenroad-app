@@ -1,6 +1,26 @@
 {
- "updated": "19.12.2026 09:45",
+ "updated": "23.12.2026 01:56",
  "cars": [
+  {
+   "id": "160354015",
+   "make": "BMW",
+   "model": "5-Series",
+   "year": 2023,
+   "trim": "530i AT xDrive M Sport",
+   "engine": "2.0 л (258 л.с.)",
+   "fuel": "гибрид",
+   "box": "АКПП",
+   "drive": "4WD",
+   "km": "42 000 км",
+   "price": 7200000,
+   "abroad": false,
+   "noMileageRu": false,
+   "location": "Владивосток",
+   "url": "https://auto.drom.ru/vladivostok/bmw/5-series/160354015.html",
+   "img": "img/160354015.jpg",
+   "cls": 1,
+   "photos": 12
+  },
   {
    "id": "468961530",
    "make": "Toyota",
